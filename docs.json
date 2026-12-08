@@ -256,6 +256,7 @@
               "reliquary-tc/deployment/fly",
               "reliquary-tc/deployment/home-server",
               "reliquary-tc/deployment/hosted-clients",
+              "reliquary-tc/deployment/managed-review",
               "reliquary-tc/deployment/openapi-bridge",
               "reliquary-tc/deployment/railway",
               "reliquary-tc/deployment/render",
