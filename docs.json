@@ -43,6 +43,7 @@
             "group": "Guides",
             "pages": [
               "reliquary-tc/guides/external-capture-import",
+              "reliquary-tc/guides/note-attribution",
               "reliquary-tc/guides/vault-conventions"
             ]
           },
