@@ -10,11 +10,11 @@
     "reliquary-tc": {
       "repo": "The-40-Thieves/reliquary-tc",
       "ref": "docs-site",
-      "sha": "d224ad567dc305779d377fb077260411b1c05afa"
+      "sha": "7727c54937d60ac3e0f3f78302c8dc962e706fdc"
     },
     "own-the-house": {
       "repo": "The-40-Thieves/own-the-house",
-      "sha": "361fe60ce78939ddb0726e6cc015671fe721fa9d"
+      "sha": "8cac51976aabfa27fef86c36c29316f28066713b"
     },
     "codecalc": {
       "repo": "The-40-Thieves/codecalc",
