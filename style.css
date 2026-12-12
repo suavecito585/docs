@@ -1,0 +1,23 @@
+/* Share the hub's display face and keep long reference headings readable on phones. */
+h1, h2, h3 {
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+#header::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  margin-bottom: 1rem;
+  background: #bd2331;
+}
+
+.dark #header::before {
+  background: #d33740;
+}

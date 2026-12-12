@@ -24,3 +24,11 @@ sources:
     ref: docs-site
     destination: audio-forge
     name: audio-forge
+  - repo: The-40-Thieves/agent-graph
+    path: docs
+    destination: agent-graph
+    name: Agent Graph
+  - repo: The-40-Thieves/caravanserai
+    path: docs
+    destination: caravanserai
+    name: Caravanserai

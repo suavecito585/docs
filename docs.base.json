@@ -4,9 +4,9 @@
   "name": "The 40 Thieves",
   "description": "Documentation for The 40 Thieves open-source projects.",
   "colors": {
-    "primary": "#7C3AED",
-    "light": "#A78BFA",
-    "dark": "#6D28D9"
+    "primary": "#BD2331",
+    "light": "#D6B473",
+    "dark": "#80520C"
   },
   "navigation": {
     "tabs": [
@@ -19,19 +19,27 @@
         "groups": [{ "sourceRef": "The-40-Thieves/reliquary-tc" }]
       },
       {
-        "tab": "own-the-house",
+        "tab": "Agent Graph",
+        "groups": [{ "sourceRef": "The-40-Thieves/agent-graph" }]
+      },
+      {
+        "tab": "Caravanserai",
+        "groups": [{ "sourceRef": "The-40-Thieves/caravanserai" }]
+      },
+      {
+        "tab": "Own the House",
         "groups": [{ "sourceRef": "The-40-Thieves/own-the-house" }]
       },
       {
-        "tab": "codecalc",
+        "tab": "CodeCalc",
         "groups": [{ "sourceRef": "The-40-Thieves/codecalc" }]
       },
       {
-        "tab": "alexandria-mcp",
+        "tab": "Alexandria MCP",
         "groups": [{ "sourceRef": "The-40-Thieves/alexandria-mcp" }]
       },
       {
-        "tab": "audio-forge",
+        "tab": "Audio Forge",
         "groups": [{ "sourceRef": "The-40-Thieves/audio-forge" }]
       }
     ]
@@ -45,11 +53,48 @@
     "primary": {
       "type": "github",
       "href": "https://github.com/The-40-Thieves"
-    }
+    },
+    "links": [
+      {
+        "label": "Projects",
+        "href": "https://the40thieves.dev/#projects"
+      },
+      {
+        "label": "Changelog",
+        "href": "https://the40thieves.dev/changelog/"
+      }
+    ]
   },
   "footer": {
     "socials": {
       "github": "https://github.com/The-40-Thieves"
+    }
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "background": {
+    "color": {
+      "light": "#F8F7F3",
+      "dark": "#0E0F11"
+    }
+  },
+  "logo": {
+    "light": "/brand/Veil-Horizontal-Black.svg",
+    "dark": "/brand/Veil-Horizontal-Ivory.svg",
+    "href": "/"
+  },
+  "favicon": "/brand/favicon.svg",
+  "fonts": {
+    "body": {
+      "family": "Inter",
+      "source": "/fonts/inter-latin.woff2",
+      "format": "woff2"
+    },
+    "heading": {
+      "family": "Thieves Incised",
+      "source": "/fonts/ThievesIncised-Variable.woff2",
+      "format": "woff2"
     }
   }
 }
