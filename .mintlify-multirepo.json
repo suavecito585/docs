@@ -4,7 +4,9 @@
     "own-the-house",
     "codecalc",
     "alexandria-mcp",
-    "audio-forge"
+    "audio-forge",
+    "agent-graph",
+    "caravanserai"
   ],
   "sources": {
     "reliquary-tc": {
@@ -30,6 +32,14 @@
       "repo": "The-40-Thieves/audio-forge",
       "ref": "docs-site",
       "sha": "67d0b9bdef4f3b14220941d707a137874d0e380b"
+    },
+    "agent-graph": {
+      "repo": "The-40-Thieves/agent-graph",
+      "sha": "8aec6dd3a39055f349e786cda6086a6bef386e8f"
+    },
+    "caravanserai": {
+      "repo": "The-40-Thieves/caravanserai",
+      "sha": "9863098b78bf0c08109d271fb9a1b88ac1ffd770"
     }
   }
 }
