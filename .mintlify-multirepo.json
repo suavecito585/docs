@@ -35,11 +35,11 @@
     },
     "agent-graph": {
       "repo": "The-40-Thieves/agent-graph",
-      "sha": "1314eb60f7c44ab2f61f51e2275e81c95aa84b7e"
+      "sha": "f5a3e5e43953f671b9498adc81e478c5b177c83a"
     },
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
-      "sha": "2e40da5d17b82f2c4c411bdf9bbd4edee9f42da6"
+      "sha": "a819212e9bf2d39020cf87789915c6d6400e0749"
     }
   }
 }
