@@ -328,9 +328,32 @@
         "tab": "Caravanserai",
         "groups": [
           {
-            "group": "Caravanserai",
+            "group": "Get started",
             "pages": [
-              "caravanserai/index"
+              "caravanserai/index",
+              "caravanserai/concepts"
+            ]
+          },
+          {
+            "group": "Run Caravanserai",
+            "pages": [
+              "caravanserai/hosts/bun",
+              "caravanserai/hosts/durable-object",
+              "caravanserai/standalone",
+              "caravanserai/daemon"
+            ]
+          },
+          {
+            "group": "Backends",
+            "pages": [
+              "caravanserai/backends"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "caravanserai/reference/tools",
+              "caravanserai/reference/errors"
             ]
           }
         ]
