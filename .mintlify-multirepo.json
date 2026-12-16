@@ -16,7 +16,7 @@
     },
     "own-the-house": {
       "repo": "The-40-Thieves/own-the-house",
-      "sha": "934c891f79e09d9ec409e61446638d7646f27f28"
+      "sha": "48ed4ba91ff6cc34790d0beb05a4cd4cdcde1bf7"
     },
     "codecalc": {
       "repo": "The-40-Thieves/codecalc",
@@ -35,11 +35,11 @@
     },
     "agent-graph": {
       "repo": "The-40-Thieves/agent-graph",
-      "sha": "7ae6a517de6dc9c32c3e32c8b35293b4989e935e"
+      "sha": "3ea1fd045d007ecd87f97bf7fdead143c9bda57c"
     },
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
-      "sha": "816c026d6697c08e84dd76c7274480a4901bde88"
+      "sha": "d574a4e70aec0513bd3a69d6bb5f43d7aeecd47a"
     }
   }
 }
