@@ -1,4 +1,7 @@
+Aetheris
 gapless
+smartmontools
 soundboost
 Suavecito
+Tauri
 toolkit's
