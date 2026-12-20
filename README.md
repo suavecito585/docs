@@ -6,13 +6,13 @@ its own repository.
 
 | Project | Source | Published at |
 |---|---|---|
-| Agent Graph | [The-40-Thieves/agent-graph](https://github.com/The-40-Thieves/agent-graph) | `/agent-graph` |
-| Alexandria MCP | [The-40-Thieves/alexandria-mcp](https://github.com/The-40-Thieves/alexandria-mcp) | `/alexandria-mcp` |
-| Audio Forge | [The-40-Thieves/audio-forge](https://github.com/The-40-Thieves/audio-forge) | `/audio-forge` |
-| Caravanserai | [The-40-Thieves/caravanserai](https://github.com/The-40-Thieves/caravanserai) | `/caravanserai` |
-| CodeCalc | [The-40-Thieves/codecalc](https://github.com/The-40-Thieves/codecalc) | `/codecalc` |
-| Own the House | [The-40-Thieves/own-the-house](https://github.com/The-40-Thieves/own-the-house) | `/own-the-house` |
-| Reliquary-TC | [The-40-Thieves/reliquary-tc](https://github.com/The-40-Thieves/reliquary-tc) | `/reliquary-tc` |
+| Agent Graph | [The-40-Thieves/agent-graph · main/docs](https://github.com/The-40-Thieves/agent-graph/tree/main/docs) | `/agent-graph` |
+| Alexandria MCP | [The-40-Thieves/alexandria-mcp · docs-site](https://github.com/The-40-Thieves/alexandria-mcp/tree/docs-site) | `/alexandria-mcp` |
+| Audio Forge | [The-40-Thieves/audio-forge · docs-site](https://github.com/The-40-Thieves/audio-forge/tree/docs-site) | `/audio-forge` |
+| Caravanserai | [The-40-Thieves/caravanserai · main/docs](https://github.com/The-40-Thieves/caravanserai/tree/main/docs) | `/caravanserai` |
+| CodeCalc | [The-40-Thieves/codecalc · docs-site](https://github.com/The-40-Thieves/codecalc/tree/docs-site) | `/codecalc` |
+| Own the House | [The-40-Thieves/own-the-house · main/docs](https://github.com/The-40-Thieves/own-the-house/tree/main/docs) | `/own-the-house` |
+| Reliquary-TC | [The-40-Thieves/reliquary-tc · docs-site](https://github.com/The-40-Thieves/reliquary-tc/tree/docs-site) | `/reliquary-tc` |
 
 ## How it works
 
