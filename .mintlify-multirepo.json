@@ -38,7 +38,7 @@
     },
     "agent-graph": {
       "repo": "The-40-Thieves/agent-graph",
-      "sha": "8e214620e5a502cc2c6537e03bfa1bef66dc9445"
+      "sha": "215109db5e99e4990986a0c7eec9310f93e99a86"
     },
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
@@ -46,15 +46,15 @@
     },
     "suavecitos-soundboost-ai-toolkit": {
       "repo": "The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit",
-      "sha": "10026e1de77fde2add4fc6556cadf74ee63438f6"
+      "sha": "766b0bb48b718b6a279b013b36bdb7580813cca7"
     },
     "aetheris-rs": {
       "repo": "The-40-Thieves/aetheris-rs",
-      "sha": "31cf74d04bbd1e1276cea49361d13dd294f7cd15"
+      "sha": "649f6f27dfac6dfcb031b89f84b5187e19c52159"
     },
     "deepmind-math-ds": {
       "repo": "The-40-Thieves/deepmind-math-ds",
-      "sha": "df30a16e2d4b2c62bee70b265eed977adb4944c7"
+      "sha": "ff5c9311a6224a8163ef0a7d0bb426e3c5e2fd56"
     }
   }
 }
