@@ -1,23 +1,200 @@
-/* Share the hub's display face and keep long reference headings readable on phones. */
+/* The same ink, gold and silk as the project directory on the40thieves.dev. */
+:root {
+  --hub-paper: #f5f2eb;
+  --hub-ink: #141b26;
+  --hub-gold: #805008;
+  --hub-red: #b51e33;
+  --hub-silk: url('/brand/silk-day.webp');
+  --hub-rule: rgb(20 27 38 / 16%);
+  --hub-pane: linear-gradient(150deg, #fff9, #fff3);
+}
+
+.dark {
+  --hub-paper: #080a0d;
+  --hub-ink: #f5f2eb;
+  --hub-gold: #e8c587;
+  --hub-red: #c62838;
+  --hub-silk: url('/brand/silk-night.webp');
+  --hub-rule: rgb(245 242 235 / 16%);
+  --hub-pane: linear-gradient(150deg, #313944aa, #151a2280);
+}
+
 h1, h2, h3 {
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
 
-h1 {
+#header h1 {
   letter-spacing: -0.025em;
-  font-weight: 600;
+  font-weight: 490;
+  color: var(--hub-ink);
 }
 
 #header::before {
   content: "";
   display: block;
-  width: 2.5rem;
-  height: 3px;
+  width: 2.125rem;
+  height: 1px;
   margin-bottom: 1rem;
-  background: #bd2331;
+  background: var(--hub-gold);
 }
 
-.dark #header::before {
-  background: #d33740;
+/* Widen the centered landing page only. Keep article line lengths unchanged. */
+*:has(> #content-container .docs-directory) {
+  max-width: 64rem;
+}
+
+/* Keep the artwork out of the text column and off long reference pages. */
+#content-area:has(.docs-directory) #header {
+  isolation: isolate;
+  padding-top: 1.5rem;
+}
+
+#content-area:has(.docs-directory) #header::after {
+  content: "";
+  position: absolute;
+  inset: -2rem 0 -5.5rem 12%;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--hub-silk) center / 100% 100% no-repeat,
+    radial-gradient(ellipse at 70% 72%, color-mix(in srgb, var(--hub-gold) 12%, transparent), transparent 58%);
+  mask-image: linear-gradient(90deg, transparent 15%, black 78%, transparent),
+    linear-gradient(180deg, transparent, black 40%, black 83%, transparent);
+  mask-composite: intersect;
+}
+
+#content-area:has(.docs-directory) #header p {
+  max-width: 44ch;
+  text-wrap: pretty;
+}
+
+#content .hub-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 2.5rem;
+}
+
+#content .hub-actions a {
+  display: inline-flex;
+  gap: 0.875rem;
+  align-items: center;
+  min-height: 46px;
+  padding-inline: 1.125rem;
+  border: 1px solid var(--hub-rule);
+  border-radius: 0.6rem;
+  background: var(--hub-pane);
+  color: var(--hub-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+#content .hub-actions a:first-child {
+  color: white;
+  background: var(--hub-red);
+  box-shadow: inset 0 1px 0 #ffffff30;
+}
+
+#content .hub-actions a:hover {
+  border-color: var(--hub-gold);
+}
+
+#content .docs-directory {
+  list-style: none;
+  margin: 1rem 0 2.75rem;
+  padding: 0;
+  border-bottom: 1px solid var(--hub-rule);
+}
+
+#content .docs-directory li {
+  margin: 0;
+  padding: 0;
+  scroll-margin-top: 9rem;
+  border-top: 1px solid var(--hub-rule);
+}
+
+#content .docs-directory a {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) minmax(0, 2fr) 1.5rem;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 0.25rem;
+  text-decoration: none;
+  border: 0;
+  color: var(--hub-ink);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#content .docs-directory svg {
+  color: var(--hub-gold);
+  background: var(--hub-pane);
+  box-shadow: inset 0 1px 0 var(--hub-rule);
+  border-radius: 50%;
+}
+
+#content .docs-directory .project-name {
+  font-size: 1.0625rem;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+#content .docs-directory .project-summary {
+  font-size: 0.9375rem;
+  color: color-mix(in srgb, var(--hub-ink) 82%, var(--hub-paper));
+  text-wrap: pretty;
+}
+
+#content .docs-directory .project-arrow {
+  font-size: 1.25rem;
+  color: var(--hub-gold);
+}
+
+#content .docs-directory a:is(:focus-visible, :hover) .project-name {
+  color: var(--hub-gold);
+}
+
+#content :is(.docs-directory, .hub-actions) a:focus-visible {
+  outline: 2px solid var(--hub-gold);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .docs-directory .project-arrow {
+    transition: transform 180ms ease-out;
+  }
+
+  .docs-directory a:is(:focus-visible, :hover) .project-arrow {
+    transform: translateX(4px);
+  }
+}
+
+@media (max-width: 680px) {
+  #content-area:has(.docs-directory) #header::after {
+    opacity: 0.55;
+  }
+
+  #content .docs-directory a {
+    grid-template-columns: 44px minmax(0, 1fr) 1.25rem;
+    gap: 0.2rem 0.875rem;
+  }
+
+  #content .docs-directory svg {
+    grid-row: 1 / 3;
+  }
+
+  .docs-directory .project-summary {
+    grid-column: 2;
+  }
+
+  .docs-directory .project-arrow {
+    grid-column: 3;
+    grid-row: 1 / 3;
+  }
+
+  #content .hub-actions a {
+    padding-inline: 0.75rem;
+    gap: 0.5rem;
+  }
 }
