@@ -7,7 +7,9 @@
     "audio-forge",
     "agent-graph",
     "caravanserai",
-    "suavecitos-soundboost-ai-toolkit"
+    "suavecitos-soundboost-ai-toolkit",
+    "aetheris-rs",
+    "deepmind-math-ds"
   ],
   "sources": {
     "reliquary-tc": {
@@ -45,6 +47,14 @@
     "suavecitos-soundboost-ai-toolkit": {
       "repo": "The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit",
       "sha": "10026e1de77fde2add4fc6556cadf74ee63438f6"
+    },
+    "aetheris-rs": {
+      "repo": "The-40-Thieves/aetheris-rs",
+      "sha": "31cf74d04bbd1e1276cea49361d13dd294f7cd15"
+    },
+    "deepmind-math-ds": {
+      "repo": "The-40-Thieves/deepmind-math-ds",
+      "sha": "df30a16e2d4b2c62bee70b265eed977adb4944c7"
     }
   }
 }
