@@ -41,6 +41,10 @@
       {
         "tab": "Reliquary-TC",
         "groups": [{ "sourceRef": "The-40-Thieves/reliquary-tc" }]
+      },
+      {
+        "tab": "SoundBoost.ai Toolkit",
+        "groups": [{ "sourceRef": "The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit" }]
       }
     ]
   },
