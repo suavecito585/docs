@@ -21,7 +21,7 @@
     "codecalc": {
       "repo": "The-40-Thieves/codecalc",
       "ref": "docs-site",
-      "sha": "5dfab9ff4f09edf0ae23a46ea7a0678dfdd5ab48"
+      "sha": "8de14eed628e2254070d99cfcd8f3ee51e5efc6b"
     },
     "alexandria-mcp": {
       "repo": "The-40-Thieves/alexandria-mcp",
@@ -35,7 +35,7 @@
     },
     "agent-graph": {
       "repo": "The-40-Thieves/agent-graph",
-      "sha": "cf7f48a3ee21c928c43be7374bfeb3dfdf110bad"
+      "sha": "ac385c9d508db163bedf249e12b70f1331608fd8"
     },
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
