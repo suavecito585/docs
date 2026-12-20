@@ -1,5 +1,45 @@
 /* The same ink, gold and silk as the project directory on the40thieves.dev. */
 :root {
+  --glass-logo: linear-gradient(
+    135deg,
+    #996128 4%,
+    #52412e 27%,
+    #111924 42%,
+    #9c6427 57%,
+    #161e2b 71%,
+    #905c22
+  );
+  --obsidian-sky: radial-gradient(
+    ellipse 49% 98% at 80% 49%,
+    #fffcf5,
+    #c2c7cc 52%,
+    #e3ded5 74%,
+    var(--hub-paper)
+  );
+  --obsidian-glow: radial-gradient(circle at 38% 33%, #fff, #a6a9b1 42%, transparent 70%);
+  --obsidian-pane: linear-gradient(
+    90deg,
+    #89725d63,
+    #f9e8ca61 15%,
+    #ffffffad 35%,
+    #f8f8f84a 47%,
+    #a4aab447 63%,
+    #fff5e9aa 84%,
+    #e2c6a54f
+  );
+  --obsidian-rim: linear-gradient(
+    90deg,
+    #88501c,
+    #fbf5e7 14%,
+    #78532da8 29%,
+    #62697599 46%,
+    #fff 63%,
+    #b37b34 84%,
+    #6b431c
+  );
+  --obsidian-shadow: #2b303b38;
+  --hub-glass: url('/brand/glass-day.webp');
+  --hub-muted: #4d5a6b;
   --hub-paper: #f5f2eb;
   --hub-ink: #141b26;
   --hub-gold: #805008;
@@ -10,6 +50,27 @@
 }
 
 .dark {
+  --glass-logo: linear-gradient(
+    135deg,
+    #c79455 4%,
+    #ffe6bb 27%,
+    #fdf6e5 42%,
+    #c79b63 57%,
+    #ffedc9 71%,
+    #c19b68
+  );
+  --obsidian-sky: radial-gradient(
+    ellipse 47% 98% at 80% 49%,
+    #363e48,
+    #171d25 52%,
+    var(--hub-paper) 95%
+  );
+  --obsidian-glow: radial-gradient(circle at 38% 33%, #606a79, #222831 40%, transparent 70%);
+  --obsidian-pane: linear-gradient(90deg, #181f2d80, #383e475e, #080b127a, #41495255);
+  --obsidian-rim: linear-gradient(90deg, #f9e3bc, #fcf4de10, #c69b6b66, #fafafa40, #f7c881);
+  --obsidian-shadow: #0008;
+  --hub-glass: url('/brand/glass-night.webp');
+  --hub-muted: #aeb9c9;
   --hub-paper: #080a0d;
   --hub-ink: #f5f2eb;
   --hub-gold: #e8c587;
@@ -39,40 +100,321 @@ h1, h2, h3 {
   background: var(--hub-gold);
 }
 
-/* Widen the centered landing page only. Keep article line lengths unchanged. */
-*:has(> #content-container .docs-directory) {
-  max-width: 64rem;
+/* Shared with the site masthead. The logo link also works when the menu collapses. */
+#navbar-transition {
+  background: color-mix(in srgb, var(--hub-paper) 92%, transparent);
+  border-color: var(--hub-rule);
+  backdrop-filter: blur(18px);
 }
 
-/* Keep the artwork out of the text column and off long reference pages. */
-#content-area:has(.docs-directory) #header {
+#navbar a:has(img.nav-logo) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 1rem;
+  color: var(--hub-gold);
+}
+
+#navbar .nav-logo {
+  width: clamp(9rem, 14vw, 13.5rem);
+  height: auto;
+}
+
+#navbar a:has(img.nav-logo)::before {
+  content: "← Home";
+  white-space: nowrap;
+  border-right: 1px solid var(--hub-rule);
+  padding-right: 1rem;
+  line-height: 1.5;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+#navbar :is(.navbar-link, .nav-tabs) a:hover,
+#navbar a:has(img.nav-logo):hover {
+  color: var(--hub-gold);
+}
+
+#navbar a:focus-visible,
+#content .directory-heading a:focus-visible {
+  outline: 2px solid var(--hub-gold);
+  outline-offset: 3px;
+}
+
+#navbar #theme-preference-menu-trigger {
+  border: 1px solid var(--hub-rule);
+  border-radius: 50%;
+  color: var(--hub-gold);
+}
+
+@media (max-width: 76rem) {
+  #navbar .nav-logo { width: 8.5rem; }
+  #navbar .nav-tabs { column-gap: 1rem; font-size: .8125rem; }
+}
+
+/* The hosted site adds an assistant beside search. Keep both controls in view. */
+@media (min-width: 64rem) and (max-width: 72rem) {
+  #navbar :is(#search-bar-entry, #assistant-entry) > span.flex-none:last-child {
+    display: none;
+  }
+
+  #navbar .navbar-link { margin-inline: 0; }
+  #navbar ul:has(> .navbar-link) { column-gap: .875rem; }
+}
+
+@media (max-width: 30rem) {
+  #footer div:has(> a[href*="github.com/The-40-Thieves"]) { min-width: 0; }
+  #navbar a:has(img.nav-logo) { gap: .5rem; }
+  #navbar a:has(img.nav-logo)::before { padding-right: .5rem; font-size: .8125rem; }
+  #navbar .nav-logo { width: clamp(6rem, 30vw, 8.5rem); }
+}
+
+/* A quieter version of the same material behind the title of every guide. */
+#content-area:not(:has(.docs-hero)) #header {
   isolation: isolate;
-  padding-top: 1.5rem;
+  padding-block: .75rem 1.25rem;
+  border-bottom: 1px solid var(--hub-rule);
 }
 
-#content-area:has(.docs-directory) #header::after {
+#content-area:not(:has(.docs-hero)) #header::after {
   content: "";
   position: absolute;
-  inset: -2rem 0 -5.5rem 12%;
+  inset: -2rem 0 0;
   z-index: -1;
   pointer-events: none;
-  background: var(--hub-silk) center / 100% 100% no-repeat,
-    radial-gradient(ellipse at 70% 72%, color-mix(in srgb, var(--hub-gold) 12%, transparent), transparent 58%);
-  mask-image: linear-gradient(90deg, transparent 15%, black 78%, transparent),
-    linear-gradient(180deg, transparent, black 40%, black 83%, transparent);
+  background: var(--hub-silk) right bottom / 100% 100% no-repeat,
+    var(--hub-glass) right center / 65% 140% no-repeat;
+  mask-image: linear-gradient(90deg, transparent 25%, black 85%),
+    linear-gradient(180deg, transparent, black 80%);
   mask-composite: intersect;
+  opacity: .34;
 }
 
-#content-area:has(.docs-directory) #header p {
-  max-width: 44ch;
+#content-area:not(:has(.docs-hero)) #header h1 {
+  font-size: clamp(2rem, 4vw, 2.85rem);
+  line-height: 1.16;
+}
+
+#content :is(.card, .code-block) {
+  background-color: color-mix(in srgb, var(--hub-ink) 4%, var(--hub-paper));
+  border-color: var(--hub-rule);
+}
+
+/* Only the directory replaces the generated title with an illustrated heading. */
+*:has(> #content-container .docs-hero) {
+  max-width: 83rem;
+}
+
+#content-container:has(.docs-hero) > div {
+  padding-top: 0;
+}
+
+#content-area:has(.docs-hero) #header {
+  display: none;
+}
+
+#content:has(.docs-hero) { margin-top: 0; }
+
+#content .docs-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  min-height: clamp(25rem, 34vw, 35rem);
+  border-bottom: 1px solid var(--hub-rule);
+}
+
+.docs-intro { padding: clamp(2.25rem, 4vw, 4rem) 0; }
+
+.docs-kicker,
+#content .directory-heading > a {
+  color: var(--hub-gold);
+  font: 600 .75rem/1.5 ui-monospace, monospace;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: .11em;
+}
+
+.docs-kicker {
+  display: flex;
+  align-items: center;
+  gap: .875rem;
+}
+
+.docs-kicker::before {
+  content: "";
+  width: 2.125rem;
+  height: 1px;
+  background: currentColor;
+}
+
+#content .docs-intro h1,
+#content .directory-heading h2 {
+  font-family: 'Thieves Incised', Inter, sans-serif;
+  color: var(--hub-ink);
+  font-weight: 490;
+  line-height: 1.12;
+  letter-spacing: -.025em;
+  margin: 0;
+}
+
+#content .docs-intro h1 {
+  margin: 1.15rem 0;
+  font-size: clamp(2.5rem, 4.45vw, 4.35rem);
+}
+
+.docs-intro h1 span:not([id]) { display: block; color: var(--hub-gold); }
+
+#content .docs-intro p {
+  max-width: min(44ch, 46%);
+  font-size: clamp(1rem, 1.27vw, 1.125rem);
+  line-height: 1.6;
+  color: var(--hub-muted);
   text-wrap: pretty;
+}
+
+.docs-art {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  container-type: size;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--obsidian-sky);
+  mask-image: linear-gradient(90deg, transparent 30%, black 60%, black 92%, transparent);
+}
+
+.docs-art::before, .docs-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+}
+
+.docs-art::before {
+  background: var(--hub-glass) right center / 56% 125% no-repeat;
+  mask-image: linear-gradient(90deg, transparent 44%, black 67%);
+  opacity: .55;
+}
+
+.docs-art::after {
+  background: url('/brand/grain.webp');
+  opacity: .07;
+}
+
+.dark .docs-art::before, .dark .docs-art::after { mix-blend-mode: screen; }
+
+.docs-glass, .docs-emblem, .docs-glass span {
+  position: absolute;
+  aspect-ratio: 1;
+  left: 73%;
+  top: 48%;
+  translate: -50% -50%;
+}
+
+.docs-glass {
+  width: min(46cqw, 111cqh);
+}
+
+.docs-glass::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  background: var(--obsidian-glow);
+  mask-image: radial-gradient(closest-side, black 45%, transparent 90%);
+}
+
+.docs-glass span {
+  top: 50%;
+  left: 50%;
+  width: calc(90% - var(--layer) * 3.36%);
+  aspect-ratio: 1.1;
+  rotate: calc(-.63rad + var(--layer) * .03rad);
+  border-radius: 50%;
+  background: var(--obsidian-pane);
+  box-shadow: 0 0 1.25rem var(--obsidian-shadow);
+}
+
+.docs-glass span:nth-child(1) { --layer: 0; }
+.docs-glass span:nth-child(2) { --layer: 1; }
+.docs-glass span:nth-child(3) { --layer: 2; }
+.docs-glass span:nth-child(4) { --layer: 3; }
+.docs-glass span:nth-child(5) { --layer: 4; }
+
+.docs-glass span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--obsidian-rim);
+  mask: linear-gradient(black 0 0) content-box, linear-gradient(black 0 0);
+  mask-composite: exclude;
+}
+
+.docs-emblem {
+  width: min(28cqw, 68cqh);
+  background: var(--glass-logo) 50% 50% / 125% 100%;
+  mask: url('/brand/Veil-Stacked-Ivory.svg') center / contain no-repeat;
+}
+
+.docs-silk {
+  position: absolute;
+  inset: 26% 0 0;
+  background: var(--hub-silk) center / 100% 100% no-repeat;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .docs-emblem { transition: background-position 850ms ease; }
+  .docs-hero:is(:hover, :focus-within) .docs-emblem { background-position: 100% 50%; }
+}
+
+#content .directory-heading {
+  margin: 2.25rem 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+#content .directory-heading h2 {
+  font-size: clamp(1.625rem, 3vw, 2.5rem);
+  scroll-margin-top: 9rem;
+}
+
+#content .directory-heading > a { padding-block: .875rem; }
+
+@media (max-width: 63.99rem) {
+  #content-container:has(.docs-hero) > div { padding-top: 7.5rem; }
+}
+
+@media (max-width: 48rem) {
+  #content .docs-intro h1 { font-size: clamp(1.75rem, 8.55vw, 3.5rem); }
+  #content .docs-intro p { max-width: 36ch; }
+  .docs-intro { padding: 2.25rem 0 0; }
+  .docs-art {
+    position: relative;
+    grid-row: 2;
+    height: clamp(12rem, 62vw, 17rem);
+    margin-inline: -1rem;
+    background-position: right;
+    mask-image: linear-gradient(180deg, transparent, black 25%, black 90%, transparent);
+  }
+  .docs-glass, .docs-emblem { left: 50%; top: 51%; }
+  .docs-glass { width: min(74cqw, 108cqh); }
+  .docs-emblem { width: min(49cqw, 70cqh); }
+  .docs-art::before { background-size: 100% 135%; mask-image: none; }
+  .docs-silk { inset: 35% -35% 0 -85%; }
+  #content .directory-heading { margin: 1.25rem 0 .75rem; }
+  #content .directory-heading > a { font-size: .6875rem; }
 }
 
 #content .hub-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin: 0 0 2.5rem;
+  margin: 1.75rem 0 0;
 }
 
 #content .hub-actions a {
@@ -171,10 +513,6 @@ h1, h2, h3 {
 }
 
 @media (max-width: 680px) {
-  #content-area:has(.docs-directory) #header::after {
-    opacity: 0.55;
-  }
-
   #content .docs-directory a {
     grid-template-columns: 44px minmax(0, 1fr) 1.25rem;
     gap: 0.2rem 0.875rem;
