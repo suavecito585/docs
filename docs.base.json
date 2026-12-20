@@ -60,12 +60,16 @@
     },
     "links": [
       {
-        "label": "Home",
-        "href": "https://the40thieves.dev/"
-      },
-      {
         "label": "Projects",
         "href": "https://the40thieves.dev/projects/"
+      },
+      {
+        "label": "Playground",
+        "href": "https://the40thieves.dev/alexandria/try/"
+      },
+      {
+        "label": "Design library",
+        "href": "https://the40thieves.dev/design/library/"
       },
       {
         "label": "Changelog",
@@ -128,9 +132,9 @@
     }
   },
   "logo": {
-    "light": "/brand/Veil-Horizontal-Black.svg",
-    "dark": "/brand/Veil-Horizontal-Ivory.svg",
-    "href": "/"
+    "light": "/brand/Joined-Wordmark-Black.svg",
+    "dark": "/brand/Joined-Wordmark-Ivory.svg",
+    "href": "https://the40thieves.dev/"
   },
   "favicon": "/brand/favicon.svg",
   "fonts": {
