@@ -4,35 +4,19 @@
   "name": "The 40 Thieves",
   "description": "Documentation for The 40 Thieves open-source projects.",
   "colors": {
-    "primary": "#BD2331",
-    "light": "#D6B473",
-    "dark": "#80520C"
+    "primary": "#B51E33",
+    "light": "#E8C587",
+    "dark": "#805008"
   },
   "navigation": {
     "tabs": [
       {
-        "tab": "Home",
+        "tab": "Docs",
         "pages": ["index"]
-      },
-      {
-        "tab": "Reliquary-TC",
-        "groups": [{ "sourceRef": "The-40-Thieves/reliquary-tc" }]
       },
       {
         "tab": "Agent Graph",
         "groups": [{ "sourceRef": "The-40-Thieves/agent-graph" }]
-      },
-      {
-        "tab": "Caravanserai",
-        "groups": [{ "sourceRef": "The-40-Thieves/caravanserai" }]
-      },
-      {
-        "tab": "Own the House",
-        "groups": [{ "sourceRef": "The-40-Thieves/own-the-house" }]
-      },
-      {
-        "tab": "CodeCalc",
-        "groups": [{ "sourceRef": "The-40-Thieves/codecalc" }]
       },
       {
         "tab": "Alexandria MCP",
@@ -41,6 +25,22 @@
       {
         "tab": "Audio Forge",
         "groups": [{ "sourceRef": "The-40-Thieves/audio-forge" }]
+      },
+      {
+        "tab": "Caravanserai",
+        "groups": [{ "sourceRef": "The-40-Thieves/caravanserai" }]
+      },
+      {
+        "tab": "CodeCalc",
+        "groups": [{ "sourceRef": "The-40-Thieves/codecalc" }]
+      },
+      {
+        "tab": "Own the House",
+        "groups": [{ "sourceRef": "The-40-Thieves/own-the-house" }]
+      },
+      {
+        "tab": "Reliquary-TC",
+        "groups": [{ "sourceRef": "The-40-Thieves/reliquary-tc" }]
       }
     ]
   },
@@ -56,8 +56,12 @@
     },
     "links": [
       {
+        "label": "Home",
+        "href": "https://the40thieves.dev/"
+      },
+      {
         "label": "Projects",
-        "href": "https://the40thieves.dev/#projects"
+        "href": "https://the40thieves.dev/projects/"
       },
       {
         "label": "Changelog",
@@ -68,15 +72,55 @@
   "footer": {
     "socials": {
       "github": "https://github.com/The-40-Thieves"
-    }
+    },
+    "links": [
+      {
+        "header": "The 40 Thieves",
+        "items": [
+          {
+            "label": "Home",
+            "href": "https://the40thieves.dev/"
+          },
+          {
+            "label": "Projects",
+            "href": "https://the40thieves.dev/projects/"
+          },
+          {
+            "label": "Changelog",
+            "href": "https://the40thieves.dev/changelog/"
+          }
+        ]
+      },
+      {
+        "header": "Explore",
+        "items": [
+          {
+            "label": "Project guide",
+            "href": "https://the40thieves.dev/projects/#guide"
+          },
+          {
+            "label": "Playground",
+            "href": "https://the40thieves.dev/alexandria/try/"
+          },
+          {
+            "label": "Source directory",
+            "href": "https://the40thieves.dev/alexandria/sources/"
+          },
+          {
+            "label": "Design library",
+            "href": "https://the40thieves.dev/design/library/"
+          }
+        ]
+      }
+    ]
   },
   "appearance": {
     "default": "dark"
   },
   "background": {
     "color": {
-      "light": "#F8F7F3",
-      "dark": "#0E0F11"
+      "light": "#F5F2EB",
+      "dark": "#080A0D"
     }
   },
   "logo": {

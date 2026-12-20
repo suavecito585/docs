@@ -1,45 +1,109 @@
 ---
 title: "Project documentation"
 mode: "center"
-description: "Installation guides, worked examples and tool references for our open-source projects."
+description: "Choose a project for setup instructions, worked examples and reference guides."
 ---
 
-## Reliquary-TC
-
-Connect an MCP client to your Obsidian vault. Start with [installation](/reliquary-tc/getting-started/install), then [run your first session](/reliquary-tc/getting-started/first-run).
-
-<Columns cols={2}>
-  <Card title="Tool catalog" icon="list" href="/reliquary-tc/tools/tool-catalog">
-    Find a tool by task and check its parameters.
-  </Card>
-  <Card title="Configuration reference" icon="sliders" href="/reliquary-tc/configuration/config-reference">
-    Look up settings and defaults for your server.
-  </Card>
-</Columns>
-
-[All Reliquary-TC guides](/reliquary-tc)
+<div className="hub-actions">
+  <a href="https://the40thieves.dev/projects/#guide">Project guide <span aria-hidden="true">→</span></a>
+  <a href="https://the40thieves.dev/projects/">All projects <span aria-hidden="true">↗</span></a>
+</div>
 
 ## Projects
 
-<Columns cols={2}>
-  <Card title="Agent Graph" icon="clock-rotate-left" href="/agent-graph">
-    Trace one file across sessions with different coding agents.
-  </Card>
-  <Card title="Caravanserai" icon="table-columns" href="/caravanserai">
-    Preview a shared task board for coding agents. In development.
-  </Card>
-  <Card title="Alexandria MCP" icon="book-open" href="/alexandria-mcp">
-    Search public digital libraries and cite your sources.
-  </Card>
-  <Card title="CodeCalc" icon="calculator" href="/codecalc">
-    Give agents a calculator, a code runner and a logic checker.
-  </Card>
-  <Card title="Own the House" icon="house" href="/own-the-house">
-    Set up a model gateway, tools and memory on a single host.
-  </Card>
-  <Card title="Audio Forge" icon="headphones" href="/audio-forge">
-    Prepare an audio master and check it against a delivery specification.
-  </Card>
-</Columns>
+<ul className="docs-directory not-prose" role="list">
+  <li id="agent-graph">
+    <a href="/agent-graph">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M16 12v24m0-11q15 0 15-10 M13 12a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M28 13a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M13 36a3 3 0 1 0 6 0a3 3 0 1 0-6 0" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">Agent Graph</span>
+      <span className="project-summary">Trace a file across coding sessions and see which agents changed it.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  <li id="alexandria-mcp">
+    <a href="/alexandria-mcp">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M24 18Q17 13 10 15v17q7-2 14 3 7-5 14-3V15q-7-2-14 3v17" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">Alexandria MCP</span>
+      <span className="project-summary">Search public digital libraries and cite the sources you find.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  <li id="audio-forge">
+    <a href="/audio-forge">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M10 21v6m5-11v16m5-20v24m5-18v12m5-16v20m5-14v8" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">Audio Forge</span>
+      <span className="project-summary">Prepare an audio master and check it against a delivery specification.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  <li id="caravanserai">
+    <a href="/caravanserai">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M11 14h26v20H11z M20 14v20m8-20v20M14 18h3m6 4h2m6 4h3" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">Caravanserai</span>
+      <span className="project-summary">Coordinate coding agents on a shared task board.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  <li id="codecalc">
+    <a href="/codecalc">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M18 16l-8 8 8 8m12-16 8 8-8 8m-8 3 4-22" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">CodeCalc</span>
+      <span className="project-summary">Give an agent a calculator, a code runner and a logic checker.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  <li id="own-the-house">
+    <a href="/own-the-house">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M10 23l14-12 14 12m-24-3v15h20V20M21 35v-9h6v9" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">Own the House</span>
+      <span className="project-summary">Run a model gateway, tools and memory on a single host.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+  <li id="reliquary-tc">
+    <a href="/reliquary-tc">
+      <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M24 2a22 22 0 1 0 .01 0" strokeDasharray="1 3" opacity=".64" />
+        <path d="M24 10a14 14 0 1 0 .01 0M24 15a9 9 0 1 0 .01 0M24 10v8m-3 6h6m-3-3v6" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" />
+        <path d="M24 1a2.2 2.2 0 1 0 .01 0" fill="var(--hub-red)" stroke="none" />
+      </svg>
+      <span className="project-name">Reliquary-TC</span>
+      <span className="project-summary">Connect an MCP client to your Obsidian vault and recall earlier decisions.</span>
+      <span className="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </li>
+</ul>
 
-[Visit The 40 Thieves](https://the40thieves.dev/)
+## Quick links
+
+- **Agent Graph** · [Trace a file](/agent-graph/file-history)
+- **Alexandria MCP** · [Browse sources](/alexandria-mcp/sources)
+- **Audio Forge** · [Read the engineering guide](/audio-forge/architecture_and_engineering_guide)
+- **Caravanserai** · [Run the Bun host](/caravanserai/hosts/bun)
+- **CodeCalc** · [Embed the calculator](/codecalc/embedding)
+- **Own the House** · [Set up the gateway](/own-the-house/02-gateway)
+- **Reliquary-TC** · [Install](/reliquary-tc/getting-started/install) · [First session](/reliquary-tc/getting-started/first-run) · [Tools](/reliquary-tc/tools/tool-catalog) · [Configuration](/reliquary-tc/configuration/config-reference)
