@@ -36,3 +36,11 @@ sources:
     path: docs
     destination: suavecitos-soundboost-ai-toolkit
     name: SoundBoost.ai Toolkit
+  - repo: The-40-Thieves/aetheris-rs
+    path: docs/guides
+    destination: aetheris-rs
+    name: Aetheris
+  - repo: The-40-Thieves/deepmind-math-ds
+    path: docs
+    destination: deepmind-math-ds
+    name: DeepMind Math DS

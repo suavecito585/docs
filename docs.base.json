@@ -15,6 +15,10 @@
         "pages": ["index"]
       },
       {
+        "tab": "Aetheris",
+        "groups": [{ "sourceRef": "The-40-Thieves/aetheris-rs" }]
+      },
+      {
         "tab": "Agent Graph",
         "groups": [{ "sourceRef": "The-40-Thieves/agent-graph" }]
       },
@@ -33,6 +37,10 @@
       {
         "tab": "CodeCalc",
         "groups": [{ "sourceRef": "The-40-Thieves/codecalc" }]
+      },
+      {
+        "tab": "DeepMind Math DS",
+        "groups": [{ "sourceRef": "The-40-Thieves/deepmind-math-ds" }]
       },
       {
         "tab": "Own the House",
