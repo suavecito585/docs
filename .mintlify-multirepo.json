@@ -19,7 +19,7 @@
     },
     "own-the-house": {
       "repo": "The-40-Thieves/own-the-house",
-      "sha": "d07012fe6d741467586d9c279b2a815d1d5bd0ca"
+      "sha": "af5b89d3a8140bee2f2d96df700cd48ed7451e66"
     },
     "codecalc": {
       "repo": "The-40-Thieves/codecalc",
@@ -38,23 +38,23 @@
     },
     "agent-graph": {
       "repo": "The-40-Thieves/agent-graph",
-      "sha": "215109db5e99e4990986a0c7eec9310f93e99a86"
+      "sha": "826187072ccb9fcc751eda661d2624ee0d8d1f03"
     },
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
-      "sha": "feecaf9bd28505c988523b9c03940c0ef15c9866"
+      "sha": "f5ac1db1e64713f0a07795227a30e59fd2b64af6"
     },
     "suavecitos-soundboost-ai-toolkit": {
       "repo": "The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit",
-      "sha": "766b0bb48b718b6a279b013b36bdb7580813cca7"
+      "sha": "e5e72a6e32c967c228e3e3b6b7539f8444c4d26d"
     },
     "aetheris-rs": {
       "repo": "The-40-Thieves/aetheris-rs",
-      "sha": "649f6f27dfac6dfcb031b89f84b5187e19c52159"
+      "sha": "5cc5f804c88628e48017b93b8562e0d0d39e191f"
     },
     "deepmind-math-ds": {
       "repo": "The-40-Thieves/deepmind-math-ds",
-      "sha": "ff5c9311a6224a8163ef0a7d0bb426e3c5e2fd56"
+      "sha": "05e7f6f0e25f3901a96ef6dec976d3a2640c3885"
     }
   }
 }
