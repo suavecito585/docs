@@ -6,11 +6,13 @@ its own repository.
 
 | Project | Source | Published at |
 |---|---|---|
+| Aetheris | [The-40-Thieves/aetheris-rs · master/docs/guides](https://github.com/The-40-Thieves/aetheris-rs/tree/master/docs/guides) | `/aetheris-rs` |
 | Agent Graph | [The-40-Thieves/agent-graph · main/docs](https://github.com/The-40-Thieves/agent-graph/tree/main/docs) | `/agent-graph` |
 | Alexandria MCP | [The-40-Thieves/alexandria-mcp · docs-site](https://github.com/The-40-Thieves/alexandria-mcp/tree/docs-site) | `/alexandria-mcp` |
 | Audio Forge | [The-40-Thieves/audio-forge · docs-site](https://github.com/The-40-Thieves/audio-forge/tree/docs-site) | `/audio-forge` |
 | Caravanserai | [The-40-Thieves/caravanserai · main/docs](https://github.com/The-40-Thieves/caravanserai/tree/main/docs) | `/caravanserai` |
 | CodeCalc | [The-40-Thieves/codecalc · docs-site](https://github.com/The-40-Thieves/codecalc/tree/docs-site) | `/codecalc` |
+| DeepMind Math DS | [The-40-Thieves/deepmind-math-ds · main/docs](https://github.com/The-40-Thieves/deepmind-math-ds/tree/main/docs) | `/deepmind-math-ds` |
 | Own the House | [The-40-Thieves/own-the-house · main/docs](https://github.com/The-40-Thieves/own-the-house/tree/main/docs) | `/own-the-house` |
 | Reliquary-TC | [The-40-Thieves/reliquary-tc · docs-site](https://github.com/The-40-Thieves/reliquary-tc/tree/docs-site) | `/reliquary-tc` |
 | SoundBoost.ai Toolkit | [The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit · main/docs](https://github.com/The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit/tree/main/docs) | `/suavecitos-soundboost-ai-toolkit` |
@@ -31,9 +33,11 @@ To sync now: Actions → Combine docs → Run workflow, or `gh workflow run mult
 ## Writing a project guide
 
 For a new project, keep the source in its own `docs/` folder on the default branch.
+If that folder already contains internal notes, isolate the public site in a subfolder such as
+the `docs/guides/` folder in Aetheris. The sync copies the configured folder.
 Use [SoundBoost.ai Toolkit](https://github.com/The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit/tree/main/docs) as a worked example.
 
-- Put the navigation in `docs/docs.json`. Start with `index.mdx` and `getting-started.mdx`,
+- Put `docs.json` in the configured source folder. Start with `index.mdx` and `getting-started.mdx`,
   then link to a real first task with an observable result.
 - Add task guides, integrations, command reference and troubleshooting as needed.
   Flag file changes, network access, credentials and paid steps before the relevant commands.

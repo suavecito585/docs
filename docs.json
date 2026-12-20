@@ -17,6 +17,32 @@
         ]
       },
       {
+        "tab": "Aetheris",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "aetheris-rs/index",
+              "aetheris-rs/getting-started"
+            ]
+          },
+          {
+            "group": "Workflows",
+            "pages": [
+              "aetheris-rs/ssd-writes",
+              "aetheris-rs/local-inference"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "aetheris-rs/telemetry",
+              "aetheris-rs/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Agent Graph",
         "groups": [
           {
@@ -153,6 +179,33 @@
             "pages": [
               "codecalc/security/audit-2026-08-21",
               "codecalc/security/ostif-application"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "DeepMind Math DS",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "deepmind-math-ds/index",
+              "deepmind-math-ds/getting-started",
+              "deepmind-math-ds/first-graph"
+            ]
+          },
+          {
+            "group": "Workflows",
+            "pages": [
+              "deepmind-math-ds/verification",
+              "deepmind-math-ds/google-services"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "deepmind-math-ds/tools",
+              "deepmind-math-ds/troubleshooting"
             ]
           }
         ]
