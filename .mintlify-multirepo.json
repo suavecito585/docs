@@ -6,7 +6,8 @@
     "alexandria-mcp",
     "audio-forge",
     "agent-graph",
-    "caravanserai"
+    "caravanserai",
+    "suavecitos-soundboost-ai-toolkit"
   ],
   "sources": {
     "reliquary-tc": {
@@ -40,6 +41,10 @@
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
       "sha": "feecaf9bd28505c988523b9c03940c0ef15c9866"
+    },
+    "suavecitos-soundboost-ai-toolkit": {
+      "repo": "The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit",
+      "sha": "10026e1de77fde2add4fc6556cadf74ee63438f6"
     }
   }
 }

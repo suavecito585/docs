@@ -479,6 +479,40 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "SoundBoost.ai Toolkit",
+        "groups": [
+          {
+            "group": "Start here",
+            "pages": [
+              "suavecitos-soundboost-ai-toolkit/index",
+              "suavecitos-soundboost-ai-toolkit/getting-started",
+              "suavecitos-soundboost-ai-toolkit/first-audit"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "suavecitos-soundboost-ai-toolkit/mcp",
+              "suavecitos-soundboost-ai-toolkit/reaper"
+            ]
+          },
+          {
+            "group": "SoundBoost cloud",
+            "pages": [
+              "suavecitos-soundboost-ai-toolkit/account",
+              "suavecitos-soundboost-ai-toolkit/mastering"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "suavecitos-soundboost-ai-toolkit/cli",
+              "suavecitos-soundboost-ai-toolkit/troubleshooting"
+            ]
+          }
+        ]
       }
     ]
   },
