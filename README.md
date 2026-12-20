@@ -13,6 +13,7 @@ its own repository.
 | CodeCalc | [The-40-Thieves/codecalc · docs-site](https://github.com/The-40-Thieves/codecalc/tree/docs-site) | `/codecalc` |
 | Own the House | [The-40-Thieves/own-the-house · main/docs](https://github.com/The-40-Thieves/own-the-house/tree/main/docs) | `/own-the-house` |
 | Reliquary-TC | [The-40-Thieves/reliquary-tc · docs-site](https://github.com/The-40-Thieves/reliquary-tc/tree/docs-site) | `/reliquary-tc` |
+| SoundBoost.ai Toolkit | [The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit · main/docs](https://github.com/The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit/tree/main/docs) | `/suavecitos-soundboost-ai-toolkit` |
 
 ## How it works
 
@@ -26,6 +27,20 @@ Do not edit synced folders or `docs.json` here: the next sync overwrites them. C
 docs in its own repository, and change site settings in `docs.base.json`.
 
 To sync now: Actions → Combine docs → Run workflow, or `gh workflow run multirepo.yml -R suavecito585/docs`.
+
+## Writing a project guide
+
+For a new project, keep the source in its own `docs/` folder on the default branch.
+Use [SoundBoost.ai Toolkit](https://github.com/The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit/tree/main/docs) as a worked example.
+
+- Put the navigation in `docs/docs.json`. Start with `index.mdx` and `getting-started.mdx`,
+  then link to a real first task with an observable result.
+- Add task guides, integrations, command reference and troubleshooting as needed.
+  Flag file changes, network access, credentials and paid steps before the relevant commands.
+- Use root-relative links within the child, such as `/getting-started`. The sync adds the
+  destination prefix. Keep that destination aligned with the project's website slug.
+- Run `mint validate` and `mint broken-links` from the child docs folder. Check the combined
+  preview with `mint dev`, including the directory row, quick link and mobile navigation.
 
 ## Add a project
 

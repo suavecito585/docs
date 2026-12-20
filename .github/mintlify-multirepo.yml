@@ -32,3 +32,7 @@ sources:
     path: docs
     destination: caravanserai
     name: Caravanserai
+  - repo: The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit
+    path: docs
+    destination: suavecitos-soundboost-ai-toolkit
+    name: SoundBoost.ai Toolkit
