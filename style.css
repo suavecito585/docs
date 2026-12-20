@@ -136,6 +136,7 @@ h1, h2, h3 {
 }
 
 #navbar a:focus-visible,
+#content .docs-intro p a:focus-visible,
 #content .directory-heading a:focus-visible {
   outline: 2px solid var(--hub-gold);
   outline-offset: 3px;
@@ -283,6 +284,12 @@ h1, h2, h3 {
   line-height: 1.6;
   color: var(--hub-muted);
   text-wrap: pretty;
+}
+
+#content .docs-intro p a {
+  color: var(--hub-gold);
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 
 .docs-art {

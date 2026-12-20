@@ -17,6 +17,19 @@ its own repository.
 | Reliquary-TC | [The-40-Thieves/reliquary-tc · docs-site](https://github.com/The-40-Thieves/reliquary-tc/tree/docs-site) | `/reliquary-tc` |
 | SoundBoost.ai Toolkit | [The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit · main/docs](https://github.com/The-40-Thieves/Suavecitos-Soundboost.AI-Toolkit/tree/main/docs) | `/suavecitos-soundboost-ai-toolkit` |
 
+## Guides on GitHub
+
+The [directory](https://docs.the40thieves.dev/#repository-guides) links to three repositories
+whose instructions already live alongside the code or policy.
+
+- [Homebrew Tap](https://github.com/The-40-Thieves/homebrew-tap#install) maintains install and upgrade commands.
+- [.github](https://github.com/The-40-Thieves/.github/blob/main/CONTRIBUTING.md) maintains contribution guidelines and the [security policy](https://github.com/The-40-Thieves/.github/blob/main/SECURITY.md).
+- [the40thieves.dev](https://github.com/The-40-Thieves/the40thieves.dev#publishing) explains how to trace publication.
+
+Update those instructions in their repositories. If a file or heading moves, update its link
+in `index.mdx` and here. Check each destination and heading on GitHub when reviewing links.
+These entries need no synced folder or navigation tab.
+
 ## How it works
 
 `.github/workflows/multirepo.yml` runs [`mintlify/multirepo-action`](https://github.com/mintlify/multirepo-action)
