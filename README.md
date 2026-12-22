@@ -19,10 +19,11 @@ its own repository.
 
 ## Guides on GitHub
 
-The [directory](https://docs.the40thieves.dev/#repository-guides) links to three repositories
+The [directory](https://docs.the40thieves.dev/#repository-guides) links to four repositories
 whose instructions already live alongside the code or policy.
 
 - [Homebrew Tap](https://github.com/The-40-Thieves/homebrew-tap#install) maintains install and upgrade commands.
+- [Scoop Bucket](https://github.com/The-40-Thieves/scoop-bucket#install) covers installing and updating Agent Graph on Windows x64.
 - [.github](https://github.com/The-40-Thieves/.github/blob/main/CONTRIBUTING.md) maintains contribution guidelines and the [security policy](https://github.com/The-40-Thieves/.github/blob/main/SECURITY.md).
 - [the40thieves.dev](https://github.com/The-40-Thieves/the40thieves.dev#publishing) explains how to trace publication.
 
