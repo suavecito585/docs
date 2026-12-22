@@ -52,6 +52,15 @@
               "agent-graph/getting-started",
               "agent-graph/file-history"
             ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "agent-graph/cli-reference",
+              "agent-graph/environment",
+              "agent-graph/exit-codes",
+              "agent-graph/upgrade-uninstall"
+            ]
           }
         ]
       },
