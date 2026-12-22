@@ -38,7 +38,7 @@
     },
     "agent-graph": {
       "repo": "The-40-Thieves/agent-graph",
-      "sha": "304393f5541cc797889065862c68568978c761de"
+      "sha": "652b6569bdebf88c76efd7c3971f910e80e5223c"
     },
     "caravanserai": {
       "repo": "The-40-Thieves/caravanserai",
@@ -50,7 +50,7 @@
     },
     "aetheris-rs": {
       "repo": "The-40-Thieves/aetheris-rs",
-      "sha": "5cc5f804c88628e48017b93b8562e0d0d39e191f"
+      "sha": "41c9b87c3d1d70d7ec3772730648edfe8016be09"
     },
     "deepmind-math-ds": {
       "repo": "The-40-Thieves/deepmind-math-ds",
