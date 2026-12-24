@@ -119,7 +119,8 @@
               "caravanserai/hosts/bun",
               "caravanserai/hosts/durable-object",
               "caravanserai/standalone",
-              "caravanserai/daemon"
+              "caravanserai/daemon",
+              "caravanserai/upgrading"
             ]
           },
           {
