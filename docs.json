@@ -114,6 +114,13 @@
             ]
           },
           {
+            "group": "Use a board",
+            "pages": [
+              "caravanserai/connect",
+              "caravanserai/workflows"
+            ]
+          },
+          {
             "group": "Run Caravanserai",
             "pages": [
               "caravanserai/hosts/bun",
