@@ -123,6 +123,7 @@
           {
             "group": "Run Caravanserai",
             "pages": [
+              "caravanserai/cli",
               "caravanserai/hosts/compare",
               "caravanserai/hosts/bun",
               "caravanserai/hosts/durable-object",
