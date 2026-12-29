@@ -127,6 +127,7 @@
               "caravanserai/hosts/compare",
               "caravanserai/hosts/bun",
               "caravanserai/hosts/durable-object",
+              "caravanserai/sign-in",
               "caravanserai/standalone",
               "caravanserai/daemon",
               "caravanserai/reload",
